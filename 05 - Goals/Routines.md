@@ -35,6 +35,12 @@ tags: [routines, habits]
 
 ---
 
+## 🧾 Como se regista (desde 2026-12-13)
+
+Print da app de hábitos enviado ao Rufus (BEACON) à noite; o Rufus regista. Análise diária pedida para as 22h30 (sem registo → aviso a pedir o print) e análise semanal ao domingo — decisão do André, 13-12. Alvos acima inalterados; "3h de produtividade" por esclarecer face às 15 h/semana de Craft.
+
+---
+
 ## ⚠️ Gatilhos em falta
 
 O Duolingo é o único alvo com um gatilho real, e é o único que se aguenta. A maioria dos alvos depende de lembrar e querer — que é a explicação mecânica para o estado atual, não um defeito de carácter.
