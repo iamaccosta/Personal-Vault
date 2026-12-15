@@ -37,7 +37,7 @@ tags: [routines, habits]
 
 ## 🧾 Como se regista (desde 2026-12-13)
 
-Print da app de hábitos enviado ao Rufus (BEACON) à noite; o Rufus regista. Análise diária pedida para as 22h30 (sem registo → aviso a pedir o print) e análise semanal ao domingo — decisão do André, 13-12. Alvos acima inalterados: esclarecido a 13-12 que a meta de Craft se mantém nas 15 h/semana ("3h de produtividade" sem efeito).
+Print da app de hábitos enviado ao Rufus (BEACON) à noite; o Rufus regista. Análise diária pedida para as 22h30 (sem registo → aviso a pedir o print) e análise semanal ao domingo — decisão do André, 13-12. Alvos acima inalterados: esclarecido a 13-12 que a meta de Craft se mantém nas 15 h/semana ("3h de produtividade" sem efeito). **Definição de Craft (15-12):** só tempo focado em coisas dele (AquaOS, Buzz, livro de receitas…), com cronómetro no telemóvel; não conta trabalho por conta de outrem nem tempo com outra atividade em paralelo (caminhar, jogar). Na dúvida, não conta.
 
 ---
 

@@ -26,6 +26,7 @@ tags: [pillar]
 ## ⚙️ Mecanismo
 
 - **Gatilho:** varia — as 15 h não estão distribuídas por horários fixos.
+- **Definição (2026-12-15):** conta só tempo focado em coisas dele (AquaOS, Buzz, livro de receitas…), com cronómetro no telemóvel. Não conta trabalho por conta de outrem nem tempo em que faz outra coisa (caminhar, jogar) enquanto os agentes trabalham. Na dúvida, não conta. Meta: 15 h/semana.
 - **Contador:** `craft_hours` na nota diária; estado dos projetos em [[Home|Projetos]].
 - **Modo de falha conhecido:** horas registadas sem entregar. 15 h/semana de atividade num projeto que nunca chega a um cliente pagante produz zero Capital. Regista **o que se moveu**, não só as horas.
 
